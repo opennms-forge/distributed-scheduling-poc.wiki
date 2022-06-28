@@ -1,6 +1,10 @@
 # Overview
 * Spinning up 20,000 "no-op" services is taking on the order of 30 seconds
 * Targetting startups of up to 200,000 services
+* Spinning up 50,000 "no-op" services is taking on the order of 250 seconds
+* Switching to batch deployment (using deployAllAsync() instead of deployAsync())
+  * COMPLETED START OF 20000 NO-OP SERVICE INSTANCES IN 8s 370ms
+  * COMPLETED START OF 50000 NO-OP SERVICE INSTANCES IN 59s 453ms
 
 # Measurement Steps
 
