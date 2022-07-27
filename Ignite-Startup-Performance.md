@@ -1,4 +1,5 @@
 # Overview
+* SOLVED: see Solution below
 * Spinning up 20,000 "no-op" services is taking on the order of 30 seconds
 * Targetting startups of up to 200,000 services
 * Spinning up 50,000 "no-op" services is taking on the order of 250 seconds
@@ -33,3 +34,10 @@
   * Also note these are kernel sys-calls - any user-mode operation of futex() is not included
 * 20,000 shot-lived threads were created during the startup
   * Looking at the strace output for these, they may not be adding significant overhead
+
+# Solution
+
+* Ignite Ticket: [https://issues.apache.org/jira/browse/IGNITE-17274](https://issues.apache.org/jira/browse/IGNITE-17274)
+* Update to the Ignite sources to eliminate a linear lookup inside a linear loop
+* See the Ignite ticket for more details
+* End result - startup timing is significantly faster for large numbers of services, and appears to scale linearly
