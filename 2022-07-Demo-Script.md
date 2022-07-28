@@ -1,8 +1,11 @@
 # Demo Steps
 * Present Architecture Diagram (showing test-driver, minions, grpc, ignite)
 * Show "kubectl get all" live view
-* Spin up cluster with multiple minions
+* Spin up cluster:
+  * Multiple minions
+  * Linkerd
 * Show metrics / logging UIs
+  * Linkerd "TCP" under "Namespaces -> Defaults" (shows recent bytes/sec read/write)
 * Load 64K Task Set (aka Workflow)
 * PAUSE: show flow via metrics
 * Reduce replica count to 2
